@@ -9,5 +9,6 @@ O sistema a ser construído tem como objetivo melhorar a forma como o sistema é
 Na sequência, são apresentadas as funções do produto (requisitos funcionais), bem como a classificação de suas prioridades em relação aos subsistemas do STACI.
 
 | códigos| requisito |prioridade|
+|-|-|-|
 | RF01|O sistema deve permitir o cadastro de aviões. |(X) Essencial (   ) Desejável (   ) Opcional
 | RF02 | O sistema deve permitir o cadastro de voos.|(X) Essencial (   ) Desejável (   ) Opcional
