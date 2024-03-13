@@ -12,3 +12,9 @@ Na sequência, são apresentadas as funções do produto (requisitos funcionais)
 |-|-|-|
 | RF01|O sistema deve permitir o cadastro de aviões. |(X) Essencial (   ) Desejável (   ) Opcional
 | RF02 | O sistema deve permitir o cadastro de voos.|(X) Essencial (   ) Desejável (   ) Opcional
+    Lista de funções do subsistema Gerenciar informações de empregados
+|códigos |requisito |prioridade
+|-|-|-|
+|RF09|O sistema deve permitir o cadastro de empregados. |X) Essencial (   ) Desejável (   ) Opcional
+|RF10| O sistema deve permitir A listagem de empregados. |X) Essencial (   ) Desejável (   ) Opcional
+
